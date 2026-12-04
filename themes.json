@@ -1,0 +1,18 @@
+[
+  {
+    "id": "frost-dark",
+    "name": "Frost Dark",
+    "author": "SnowMC",
+    "type": "widget",
+    "description": "Холодна темна тема з блакитними акцентами для SnowMC.",
+    "zip_url": "https://raw.githubusercontent.com/YOUR_USER/SnowMC-Themes/main/packages/frost-dark.zip"
+  },
+  {
+    "id": "snow-cat",
+    "name": "Snowy Cat Pack",
+    "author": "SnowMC",
+    "type": "cat",
+    "description": "Зимовий кіт для фону головного вікна.",
+    "zip_url": "https://raw.githubusercontent.com/YOUR_USER/SnowMC-Themes/main/packages/snow-cat.zip"
+  }
+]
